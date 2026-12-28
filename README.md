@@ -1,8 +1,5 @@
 Prueba Técnica – GrupoLyN (Google Sheets + Apps Script)
 
-Enlace al repositorio de GitHub:
-https://github.com/jose0527-code/prueba-tecnica-grupolyn
-
 1. Cómo probar la solución
 - Al abrir la hoja de cálculo, aparecerá el menú personalizado "Admin" en la barra superior.
 - Hacer clic en "Admin > Desbloquear menú Admin" e ingresar el código: GRUPOLYN2026.
